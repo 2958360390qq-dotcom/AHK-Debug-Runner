@@ -1,0 +1,7 @@
+# 用户个人配置（包含本地路径）
+AHK调试运行器.ini
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+.DS_Store
